@@ -1,0 +1,11 @@
+exact brute a=2 M=23 solutions=[]
+exact brute a=3 M=30 solutions=[]
+exact brute a=4 M=37 solutions=[]
+exact brute a=5 M=45 solutions=[]
+exact brute a=6 M=52 solutions=[]
+exact brute a=7 M=60 solutions=[]
+exact brute a=8 M=67 solutions=[]
+planted-target control found: [9, 10, 12, 14, 15, 17, 19, 20] sum 60436/101745
+negative control {2,3,6} correctly excluded (gap 3)
+pair-block integral bound verified numerically a=2..29
+ALL CHECKS PASS
